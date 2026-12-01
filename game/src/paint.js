@@ -4,7 +4,7 @@
 // lights the dark deck, the solar-flare band, and the HUD — score on top,
 // hulls in a corner, sector and wave, the tool belt, the WATCH panel, the
 // minimap — plus the title, shop, pause and game-over screens.
-import { ARENA, BELT, CORES_NEEDED, CREW, FLARE, GATE_R, INK, LAMP, MINE, SECTORS, TYPEFACE } from './tuning.js';
+import { ALERT, ARENA, BELT, CORES_NEEDED, CREW, FLARE, GATE_R, INK, LAMP, MINE, SECTORS, TYPEFACE } from './tuning.js';
 import { MOOD_LABEL } from './sim.js';
 
 export const SCREEN_TITLE = 0;
